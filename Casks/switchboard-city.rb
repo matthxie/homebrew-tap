@@ -7,7 +7,7 @@ cask "switchboard-city" do
   desc "Isometric pixel-art village of your team's agent sessions"
   homepage "https://github.com/matthxie/switchboard-city"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "SwitchboardCity.app"
 
