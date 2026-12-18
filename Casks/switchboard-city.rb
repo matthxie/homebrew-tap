@@ -1,6 +1,6 @@
 cask "switchboard-city" do
-  version "0.1.7"
-  sha256 "cadb7543cc9c55628948802349b6335be63823231636e114f570df66cfb870cf"
+  version "0.1.8"
+  sha256 "cb02c1f079747eca96835468b1a56eba65d5c628427739de63a8c92db8a32530"
 
   url "https://github.com/matthxie/switchboard-city/releases/download/v#{version}/SwitchboardCity-#{version}.zip"
   name "Switchboard City"
