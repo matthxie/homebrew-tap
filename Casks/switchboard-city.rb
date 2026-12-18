@@ -1,6 +1,6 @@
 cask "switchboard-city" do
   version "0.1.4"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "103362c86a7e273ed5811f2c0625abfc84eb4bdb6f34efe3ea57b426a7376df9"
 
   url "https://github.com/matthxie/switchboard-city/releases/download/v#{version}/SwitchboardCity-#{version}.zip"
   name "Switchboard City"
@@ -21,6 +21,7 @@ cask "switchboard-city" do
 
   zap trash: [
     "~/Library/Preferences/com.matthxie.switchboard-city.plist",
+    "~/Library/Application Support/SwitchboardCity",
     "~/Library/Caches/com.matthxie.switchboard-city",
     "~/Library/WebKit/com.matthxie.switchboard-city",
     "~/Library/Saved Application State/com.matthxie.switchboard-city.savedState",
